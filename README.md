@@ -1,6 +1,6 @@
-# 🔍 Simple Document Search Engine
+# 🔍 Inshal AI Search Engine
 
-A lightweight, educational implementation of TF-IDF and BM25 search algorithms for text document retrieval. Perfect for learning information retrieval fundamentals and understanding how search engines work under the hood.
+A simple NLP-based document search engine utilizing preprocessing techniques alongside TF-IDF and BM25 algorithms to deliver ranked search results. Built as an educational student project, this engine demonstrates the core mechanics of information retrieval — from text preprocessing to ranked document retrieval — using TF-IDF and BM25.
 
 ![Python](https://img.shields.io/badge/python-v3.7+-blue.svg)
 ![NLTK](https://img.shields.io/badge/NLTK-3.9+-green.svg)
@@ -19,8 +19,8 @@ A lightweight, educational implementation of TF-IDF and BM25 search algorithms f
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/simpleDocumentSearch.git
-cd simpleDocumentSearch
+git clone https://github.com/Inshal-Amir/inshal-ai-search-engine.git
+cd "Inshal AI Search Engine"
 pip install -r requirements.txt
 ```
 
@@ -48,19 +48,26 @@ for result in results:
     print(f"Document: {result['document']}")
 ```
 
-### Run Demo
+### Run Demo (Terminal)
 
 ```bash
 python demo.py
 ```
 
+### Run Web App
+
+```bash
+streamlit run app.py
+```
+
 ## 📁 Project Structure
 
 ```
-simpleDocumentSearch/
+Inshal AI Search Engine/
 ├── 📄 README.md
 ├── 📄 requirements.txt
-├── 🎯 demo.py                    # Interactive demonstration
+├── 🌐 app.py                     # Streamlit Web UI (NEW)
+├── 🎯 demo.py                    # Terminal demonstration
 └── search_engine/
     ├── 🧠 engine.py              # Main search engine interface
     ├── 🔧 preprocessor.py        # Text preprocessing pipeline
@@ -94,19 +101,42 @@ simpleDocumentSearch/
 ## 🎯 Example Output
 
 ```
-=== BM25 Search Results ===
+============================================================
+               INSHAL AI SEARCH ENGINE
+============================================================
+
+Welcome to the Inshal AI Search Engine!
+This simple NLP-based search engine uses TF-IDF and BM25
+to provide ranked document retrieval results.
+
+------------------------------------------------------------
+
+--- BM25 Algorithm ---
 
 Query: 'machine learning algorithms'
-  1. Score: 3.9870 - Machine learning is a subset of artificial intelligence...
-  2. Score: 1.5807 - Python is a popular programming language for data analysis...
-  3. Score: 1.2177 - Computer vision enables machines to interpret visual...
+  1. Score: 3.9870
+     Document: Machine learning is a subset of artificial intelligence...
+     Category: AI/ML
+  2. Score: 1.5807
+     Document: Python is a popular programming language for data analysis...
+     Category: Programming
+  3. Score: 1.2177
+     Document: Computer vision enables machines to interpret visual...
+     Category: AI/ML
+
+=== Inshal AI Search Engine Evaluation ===
 
 Evaluation Results:
+------------------------------
   Precision@5: 0.8000
   Recall@5: 0.9500
   F1@5: 0.8700
   MAP: 0.9508
   MRR: 1.0000
+
+============================================================
+         Thank you for using Inshal AI Search Engine
+============================================================
 ```
 
 ## 🛠️ Customization
@@ -166,12 +196,15 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-- Built for educational purposes to demonstrate IR concepts
+- Built for educational purposes as a student NLP project
 - Inspired by classic information retrieval textbooks and research papers
 - Uses NLTK for robust text preprocessing capabilities
+- Open-source libraries: [NLTK](https://www.nltk.org/) (Apache 2.0), [NumPy](https://numpy.org/) (BSD)
 
 ---
 
+> **Inshal AI Search Engine** — A student NLP project showcasing TF-IDF, BM25, and ranked document retrieval.
+
 ⭐ **Star this repo** if it helped you learn about search engines and information retrieval!
 
-[![Star History Chart](https://api.star-history.com/svg?repos=yourusername/simpleDocumentSearch&type=Date)](https://star-history.com/#yourusername/simpleDocumentSearch&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Inshal-Amir/inshal-ai-search-engine&type=Date)](https://star-history.com/#Inshal-Amir/inshal-ai-search-engine&Date)

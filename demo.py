@@ -3,6 +3,20 @@
 from search_engine.engine import DocumentSearchEngine
 from search_engine.evaluation import SearchEvaluator
 
+def print_header():
+    print("=" * 60)
+    print(" " * 15 + "INSHAL AI SEARCH ENGINE")
+    print("=" * 60)
+    print("\nWelcome to the Inshal AI Search Engine!")
+    print("This simple NLP-based search engine uses TF-IDF and BM25")
+    print("to provide ranked document retrieval results.\n")
+    print("-" * 60 + "\n")
+
+def print_footer():
+    print("=" * 60)
+    print(" " * 14 + "Thank you for using Inshal AI Search Engine")
+    print("=" * 60 + "\n")
+
 def create_sample_documents():
     return [
         "Machine learning is a subset of artificial intelligence that focuses on algorithms.",
@@ -42,7 +56,7 @@ def create_sample_metadata():
     ]
 
 def demo_search_engine():
-    print("=== Document Search Engine Demo ===\n")
+    print_header()
     
     documents = create_sample_documents()
     metadata = create_sample_metadata()
@@ -79,7 +93,7 @@ def demo_search_engine():
         print("\n" + "="*60 + "\n")
 
 def demo_evaluation():
-    print("=== Evaluation Demo ===\n")
+    print("=== Inshal AI Search Engine Evaluation ===\n")
     
     sample_ground_truth = {
         "0": {0, 1, 7, 8},
@@ -119,3 +133,4 @@ def demo_evaluation():
 if __name__ == "__main__":
     demo_search_engine()
     demo_evaluation()
+    print_footer()
